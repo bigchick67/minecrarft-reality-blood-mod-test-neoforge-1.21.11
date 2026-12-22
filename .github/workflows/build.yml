@@ -16,7 +16,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/NeoForgeMDKs/MDK-1.21.11-ModDevGradle mdk
           rm -rf mdk/src/main/java/com/example
-          unzip -o BloodyRealism-1.21.11.zip -d mdk
+          unzip -o BloodyRealism-1_21_11-v3.zip -d mdk
           sed -i 's/^mod_id=.*/mod_id=bloodyrealism/; s/^mod_group_id=.*/mod_group_id=com.bloodyrealism/' mdk/gradle.properties
       - name: 編譯
         working-directory: mdk
